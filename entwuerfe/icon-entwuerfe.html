@@ -1,0 +1,236 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>ISI reikna Icon-Entwürfe</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;700;800&display=swap">
+<style>
+/* Layout: zwei Vorschläge untereinander, je Icon groß + Größenreihe + Startbildschirm-Vorschau; Farben aus der App */
+:root {
+  --bg: #E7F0F9; --surface: #FFFFFF; --surface-2: #F3F7FC; --ink: #1E2A45; --muted: #5E6C8A; --line: #D5E0EE;
+  --blue: #3F6FD1; --orange: #D9780F; --orange-light: #F5A54A;
+  --wall-a: #9DB8E8; --wall-b: #C9A6DE;
+  --font-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #121929; --surface: #1B2438; --surface-2: #222D45; --ink: #EAF0FA; --muted: #A2B0CA; --line: #2E3A55; --wall-a: #243A66; --wall-b: #3D2A55; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #121929; --surface: #1B2438; --surface-2: #222D45; --ink: #EAF0FA; --muted: #A2B0CA; --line: #2E3A55; --wall-a: #243A66; --wall-b: #3D2A55; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 48px; }
+.wrap { max-width: 1080px; margin: 0 auto; display: grid; gap: 28px; }
+header h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(28px, 4vw, 42px); margin: 0 0 6px; line-height: 1.1; }
+header h1 .i { color: var(--blue); } header h1 .r { color: var(--orange); }
+.loader .word { color: var(--ink); }
+header p { margin: 0; color: var(--muted); max-width: 65ch; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: clamp(18px, 3vw, 32px); display: grid; gap: 22px; }
+.card-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.tag { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.card h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(22px, 2.6vw, 30px); margin: 0; }
+.card p { margin: 0; max-width: 65ch; }
+.row { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 28px; align-items: center; }
+.big svg { width: 100%; max-width: 220px; height: auto; display: block; filter: drop-shadow(0 10px 18px rgba(30, 50, 90, .22)); }
+.sizes { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px; }
+.sizes figure { margin: 0; display: grid; justify-items: center; gap: 6px; font-size: 12px; color: var(--muted); font-weight: 700; }
+.sizes svg { display: block; }
+.home { border-radius: 20px; padding: 22px; display: flex; flex-wrap: wrap; gap: 22px; background: linear-gradient(135deg, var(--wall-a), var(--wall-b)); }
+.app-tile { display: grid; justify-items: center; gap: 6px; width: 76px; font-size: 12px; font-weight: 700; color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .35); text-align: center; }
+.app-tile svg { width: 64px; height: 64px; display: block; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .25)); }
+.app-tile .ph { width: 64px; height: 64px; border-radius: 14px; background: rgba(255, 255, 255, .35); }
+.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+.variant { border: 1px solid var(--line); border-radius: 18px; padding: 16px; display: grid; gap: 10px; justify-items: center; background: var(--surface-2); text-align: center; }
+.variant svg { width: 128px; height: 128px; display: block; }
+.variant b { font-family: var(--font-display); font-weight: 600; font-size: 18px; }
+.variant span { font-size: 14px; color: var(--muted); }
+.loader { border-radius: 20px; background: var(--surface-2); border: 1px solid var(--line); padding: 28px 18px; display: grid; justify-items: center; gap: 14px; text-align: center; }
+.loader svg { width: 150px; height: 150px; display: block; }
+.loader .word { font-family: var(--font-display); font-weight: 700; font-size: 30px; line-height: 1; }
+.loader .word .i { color: var(--blue); } .loader .word .r { color: var(--orange); }
+.loader .hint { font-size: 14px; color: var(--muted); }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.controls button { font: inherit; font-weight: 800; font-size: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.controls button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+.controls button:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.notes { display: grid; gap: 6px; margin: 0; padding-left: 20px; }
+.notes li { max-width: 70ch; }
+/* Animation: die beiden Balken (I) kreisen um das stehende S */
+.orbit { transform-box: view-box; transform-origin: 90px 90px; }
+.spin-orbit .orbit { animation: orbit 1.6s cubic-bezier(.65, 0, .35, 1) infinite; }
+.s-form { transform-box: view-box; transform-origin: 90px 90px; }
+.spin-self .s-form { animation: orbit 1.6s cubic-bezier(.65, 0, .35, 1) infinite; }
+@keyframes orbit { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spin-orbit .orbit, .spin-self .s-form { animation-duration: 6s; } }
+@media (max-width: 640px) { .row { grid-template-columns: 1fr; justify-items: center; } }
+</style>
+
+<!-- Wiederverwendbare Icon-Zeichnungen -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Vorschlag 1: bestehendes Icon, Farben Blau + Orange -->
+    <symbol id="v1" viewBox="0 0 180 180">
+      <rect width="180" height="180" rx="40" fill="#3F6FD1"/>
+      <circle cx="90" cy="90" r="62" fill="#FFFFFF"/>
+      <path d="M62 62l56 56M118 62l-56 56" stroke="#D9780F" stroke-width="20" stroke-linecap="round"/>
+      <path d="M144 30l5 11 11 5-11 5-5 11-5-11-11-5 11-5z" fill="#F5A54A"/>
+    </symbol>
+    <!-- Gewählt: Vorschlag 2 · Variante B, überarbeitet (Balken so hoch und so dick wie das S) -->
+    <symbol id="final" viewBox="0 0 180 180">
+      <rect width="180" height="180" rx="40" fill="#3F6FD1"/>
+      <rect x="20" y="50.5" width="19" height="79" rx="9.5" fill="#FFFFFF"/>
+      <rect x="141" y="50.5" width="19" height="79" rx="9.5" fill="#FFFFFF"/>
+      <text x="90" y="87" text-anchor="middle" dominant-baseline="central" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="110" fill="#F5A54A">S</text>
+    </symbol>
+    <!-- Vorschlag 2a: ISI hell – Balken blau, S orange -->
+    <symbol id="v2a" viewBox="0 0 180 180">
+      <rect width="180" height="180" rx="40" fill="#FFFFFF"/>
+      <rect x="26" y="48" width="20" height="84" rx="10" fill="#3F6FD1"/>
+      <rect x="134" y="48" width="20" height="84" rx="10" fill="#3F6FD1"/>
+      <text x="90" y="92" text-anchor="middle" dominant-baseline="central" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="92" fill="#D9780F">S</text>
+    </symbol>
+    <!-- Vorschlag 2b: ISI blau – Balken weiß, S orange -->
+    <symbol id="v2b" viewBox="0 0 180 180">
+      <rect width="180" height="180" rx="40" fill="#3F6FD1"/>
+      <rect x="26" y="48" width="20" height="84" rx="10" fill="#FFFFFF"/>
+      <rect x="134" y="48" width="20" height="84" rx="10" fill="#FFFFFF"/>
+      <text x="90" y="92" text-anchor="middle" dominant-baseline="central" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="92" fill="#F5A54A">S</text>
+    </symbol>
+    <!-- Vorschlag 2c: ISI orange – Balken weiß, S blau -->
+    <symbol id="v2c" viewBox="0 0 180 180">
+      <rect width="180" height="180" rx="40" fill="#E8861A"/>
+      <rect x="26" y="48" width="20" height="84" rx="10" fill="#FFFFFF"/>
+      <rect x="134" y="48" width="20" height="84" rx="10" fill="#FFFFFF"/>
+      <text x="90" y="92" text-anchor="middle" dominant-baseline="central" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="92" fill="#2F5DBF">S</text>
+    </symbol>
+  </defs>
+</svg>
+
+<main class="wrap">
+  <header>
+    <h1><span class="i">I</span><span class="r">S</span><span class="i">I</span> reikna · Icon-Entwürfe</h1>
+    <p>Zwei Vorschläge für das App-Icon, jeweils groß, in den Größen, in denen es auf dem iPad erscheint, und auf einem Startbildschirm. Bei Vorschlag 2 gibt es unten eine Vorschau der Ladeanimation.</p>
+  </header>
+
+  <!-- Gewählt -->
+  <section class="card" aria-labelledby="t0" style="border:2px solid var(--blue)">
+    <div class="card-head"><span class="tag">Gewählt · in der App übernommen</span><h2 id="t0">Vorschlag 2 · Variante B, überarbeitet</h2></div>
+    <div class="row">
+      <div class="big"><svg viewBox="0 0 180 180" role="img" aria-label="Gewähltes Icon"><use href="#final"/></svg></div>
+      <div style="display:grid;gap:18px;min-width:0">
+        <p>Die beiden Balken sind jetzt genau so hoch wie das S und so dick wie sein Strich, dadurch wirken alle drei Zeichen wie aus einer Schrift. Das S sitzt genau in der Mitte, damit die Balken sauber darum kreisen. Alles ist etwas größer als vorher, damit das Zeichen die Fläche gut füllt.</p>
+        <div class="sizes">
+          <figure><svg width="76" height="76" viewBox="0 0 180 180" aria-hidden="true"><use href="#v2b"/></svg>vorher</figure>
+          <figure><svg width="76" height="76" viewBox="0 0 180 180" aria-hidden="true"><use href="#final"/></svg>neu · 76 px</figure>
+          <figure><svg width="60" height="60" viewBox="0 0 180 180" aria-hidden="true"><use href="#final"/></svg>60 px</figure>
+          <figure><svg width="40" height="40" viewBox="0 0 180 180" aria-hidden="true"><use href="#final"/></svg>40 px</figure>
+          <figure><svg width="20" height="20" viewBox="0 0 180 180" aria-hidden="true"><use href="#final"/></svg>20 px</figure>
+        </div>
+      </div>
+    </div>
+    <div class="home" aria-label="Vorschau auf dem Startbildschirm">
+      <div class="app-tile"><div class="ph"></div>Fotos</div>
+      <div class="app-tile"><svg viewBox="0 0 180 180" aria-hidden="true"><use href="#final"/></svg>ISI reikna</div>
+      <div class="app-tile"><div class="ph"></div>Notizen</div>
+      <div class="app-tile"><div class="ph"></div>Kamera</div>
+    </div>
+  </section>
+
+  <!-- Vorschlag 1 -->
+  <section class="card" aria-labelledby="t1">
+    <div class="card-head"><span class="tag">Vorschlag 1</span><h2 id="t1">Bestehendes Icon in Blau und Orange</h2></div>
+    <div class="row">
+      <div class="big"><svg viewBox="0 0 180 180" role="img" aria-label="Vorschlag 1"><use href="#v1"/></svg></div>
+      <div style="display:grid;gap:18px;min-width:0">
+        <p>Form wie bisher: blaue Fläche, heller Kreis, Malzeichen und Stern. Neu: das Malzeichen in Orange, der Stern in hellem Orange, der Kreis weiß statt cremefarben. Damit passt es zum Logo „<b style="color:var(--blue)">ISI</b> <b style="color:var(--orange)">reikna</b>“.</p>
+        <div class="sizes">
+          <figure><svg width="76" height="76" viewBox="0 0 180 180" aria-hidden="true"><use href="#v1"/></svg>76 px · iPad</figure>
+          <figure><svg width="60" height="60" viewBox="0 0 180 180" aria-hidden="true"><use href="#v1"/></svg>60 px · iPhone</figure>
+          <figure><svg width="40" height="40" viewBox="0 0 180 180" aria-hidden="true"><use href="#v1"/></svg>40 px · Suche</figure>
+          <figure><svg width="20" height="20" viewBox="0 0 180 180" aria-hidden="true"><use href="#v1"/></svg>20 px · Browser-Tab</figure>
+        </div>
+      </div>
+    </div>
+    <div class="home" aria-label="Vorschau auf dem Startbildschirm">
+      <div class="app-tile"><div class="ph"></div>Fotos</div>
+      <div class="app-tile"><svg viewBox="0 0 180 180" aria-hidden="true"><use href="#v1"/></svg>ISI reikna</div>
+      <div class="app-tile"><div class="ph"></div>Notizen</div>
+      <div class="app-tile"><div class="ph"></div>Kamera</div>
+    </div>
+  </section>
+
+  <!-- Vorschlag 2 -->
+  <section class="card" aria-labelledby="t2">
+    <div class="card-head"><span class="tag">Vorschlag 2</span><h2 id="t2">„ISI“ – die beiden I als Balken</h2></div>
+    <p>Die beiden I werden zu runden Balken, das S steht in der Mitte. Drei Farbvarianten zur Auswahl:</p>
+    <div class="variants">
+      <div class="variant"><svg viewBox="0 0 180 180" role="img" aria-label="Variante A"><use href="#v2a"/></svg><b>A · Hell</b><span>Weiße Fläche, Balken blau, S orange. Wirkt wie das Logo.</span></div>
+      <div class="variant"><svg viewBox="0 0 180 180" role="img" aria-label="Variante B"><use href="#v2b"/></svg><b>B · Blau</b><span>Blaue Fläche, Balken weiß, S hellorange. Fällt am Startbildschirm stark auf.</span></div>
+      <div class="variant"><svg viewBox="0 0 180 180" role="img" aria-label="Variante C"><use href="#v2c"/></svg><b>C · Orange</b><span>Orange Fläche, Balken weiß, S blau. Warm und kindlich.</span></div>
+    </div>
+    <div class="sizes" aria-label="Größen der Varianten">
+      <figure><svg width="76" height="76" viewBox="0 0 180 180" aria-hidden="true"><use href="#v2a"/></svg>A · 76 px</figure>
+      <figure><svg width="76" height="76" viewBox="0 0 180 180" aria-hidden="true"><use href="#v2b"/></svg>B · 76 px</figure>
+      <figure><svg width="76" height="76" viewBox="0 0 180 180" aria-hidden="true"><use href="#v2c"/></svg>C · 76 px</figure>
+      <figure><svg width="40" height="40" viewBox="0 0 180 180" aria-hidden="true"><use href="#v2a"/></svg>A · 40</figure>
+      <figure><svg width="40" height="40" viewBox="0 0 180 180" aria-hidden="true"><use href="#v2b"/></svg>B · 40</figure>
+      <figure><svg width="40" height="40" viewBox="0 0 180 180" aria-hidden="true"><use href="#v2c"/></svg>C · 40</figure>
+      <figure><svg width="20" height="20" viewBox="0 0 180 180" aria-hidden="true"><use href="#v2b"/></svg>B · 20</figure>
+    </div>
+    <div class="home" aria-label="Vorschau auf dem Startbildschirm">
+      <div class="app-tile"><svg viewBox="0 0 180 180" aria-hidden="true"><use href="#v2a"/></svg>Variante A</div>
+      <div class="app-tile"><svg viewBox="0 0 180 180" aria-hidden="true"><use href="#v2b"/></svg>Variante B</div>
+      <div class="app-tile"><svg viewBox="0 0 180 180" aria-hidden="true"><use href="#v2c"/></svg>Variante C</div>
+      <div class="app-tile"><div class="ph"></div>Notizen</div>
+    </div>
+
+    <h2 style="font-size:22px">Ladebildschirm: zwei Varianten (Vorschau)</h2>
+    <div class="loader">
+      <svg id="anim" class="spin-orbit" viewBox="0 0 180 180" role="img" aria-label="Ladeanimation: die beiden Balken drehen sich, das S bleibt stehen">
+        <rect width="180" height="180" rx="40" fill="#3F6FD1"/>
+        <g class="orbit">
+          <rect class="bar" x="20" y="50.5" width="19" height="79" rx="9.5" fill="#FFFFFF"/>
+          <rect class="bar" x="141" y="50.5" width="19" height="79" rx="9.5" fill="#FFFFFF"/>
+        </g>
+        <path class="s-form" fill="#F5A54A" d="M89.99 129.66Q83.28 129.66 78.61 128Q73.93 126.36 70.96 124.1Q67.99 121.84 66.45 119.97Q64.91 118.1 64.58 117.66Q62.38 114.91 61.89 112.72Q61.39 110.52 62.55 108.31Q63.7 106.11 66.45 103.47Q68.98 101.05 71.4 100.78Q73.82 100.5 76.19 101.82Q78.55 103.14 80.75 105.67Q83.39 108.64 85.26 109.69Q87.13 110.73 89.55 110.73Q92.52 110.73 94.39 110.02Q96.26 109.3 97.14 107.82Q98.02 106.33 98.02 104.03Q98.02 102.16 96.15 101.11Q94.28 100.06 91.26 99.3Q88.23 98.53 84.49 97.59Q80.75 96.66 77.12 95.11Q74.92 94.23 72.83 92.91Q70.74 91.59 68.93 89.89Q67.11 88.19 65.79 85.82Q64.47 83.45 63.76 80.48Q63.04 77.52 63.04 73.78Q63.04 67.06 66.4 61.78Q69.75 56.5 75.64 53.42Q81.52 50.34 89 50.34Q94.39 50.34 98.24 51.23Q102.09 52.11 104.57 53.31Q107.04 54.52 108.36 55.57Q109.68 56.61 110.01 56.94Q113.64 60.24 113.97 62.61Q114.3 64.97 111.33 69.38Q108.03 74.1 104.84 74.71Q101.65 75.31 97.47 72.67Q96.59 72.02 95.71 71.19Q94.83 70.36 93.35 69.76Q91.86 69.16 88.89 69.16Q87.79 69.16 86.69 69.54Q85.59 69.92 84.82 70.53Q84.05 71.13 83.56 72.01Q83.06 72.89 83.06 73.88Q83.06 76.19 84.82 77.46Q86.58 78.72 89.5 79.38Q92.41 80.04 95.93 80.7Q99.45 81.36 103.08 82.47Q106.05 83.45 108.8 85Q111.55 86.53 113.64 88.95Q115.73 91.38 117 94.95Q118.26 98.53 118.26 103.69Q118.26 110.84 115.51 115.85Q112.76 120.86 108.42 123.88Q104.07 126.91 99.18 128.28Q94.28 129.66 89.99 129.66Z"/>
+      </svg>
+      <div class="word"><span class="i">I</span><span class="r">S</span><span class="i">I</span> reikna</div>
+      <div class="hint" id="anim-hint">Variante 1: Die beiden Balken kreisen um das S, das S bleibt stehen.</div>
+      <div class="controls" role="group" aria-label="Art der Animation">
+        <button type="button" id="b-orbit" aria-pressed="true">Variante 1: Balken kreisen, S steht</button>
+        <button type="button" id="b-self" aria-pressed="false">Variante 2: S dreht sich, Balken stehen</button>
+        <button type="button" id="b-stop" aria-pressed="false">Anhalten</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="t3">
+    <div class="card-head"><span class="tag">Hinweise</span><h2 id="t3">Was beim gewählten Icon noch passiert</h2></div>
+    <ul class="notes">
+      <li>Das gewählte Icon ersetzt <code>bilder/app-icon.svg</code> und das Startbildschirm-Bild <code>app-icon-180.png</code> in der App.</li>
+      <li>Bei Vorschlag 2 wird das S für das fertige Icon in eine Form umgewandelt, damit es auf jedem Gerät gleich aussieht, auch ohne Schrift.</li>
+      <li>Die Ladeanimation ist hier nur eine Vorschau. In der App kann sie später beim Start kurz erscheinen; das wäre eine eigene Umsetzung.</li>
+      <li>Das Icon auf dem iPad-Startbildschirm ist immer ein festes Bild. Animiert werden kann nur der Ladebildschirm in der App.</li>
+    </ul>
+  </section>
+</main>
+
+<script>
+(function () {
+  var svg = document.getElementById('anim'), hint = document.getElementById('anim-hint');
+  var btn = { orbit: document.getElementById('b-orbit'), self: document.getElementById('b-self'), stop: document.getElementById('b-stop') };
+  var texte = {
+    orbit: 'Variante 1: Die beiden Balken kreisen um das S, das S bleibt stehen.',
+    self: 'Variante 2: Das S dreht sich in der Mitte, die beiden Balken bleiben stehen.',
+    stop: 'Animation angehalten.'
+  };
+  function setze(art) {
+    svg.classList.toggle('spin-orbit', art === 'orbit');
+    svg.classList.toggle('spin-self', art === 'self');
+    Object.keys(btn).forEach(function (k) { btn[k].setAttribute('aria-pressed', String(k === art)); });
+    hint.textContent = texte[art];
+  }
+  Object.keys(btn).forEach(function (k) { btn[k].addEventListener('click', function () { setze(k); }); });
+})();
+</script>
+
+</body></html>

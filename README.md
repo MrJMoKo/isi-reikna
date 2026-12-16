@@ -83,6 +83,10 @@ app.js          Logik; ganz oben CONFIG mit allen Einstellungen (Zeiten, Stufen,
 bilder/         Belohnungsbilder (SVG), Stern und App-Icon (app-icon.svg; app-icon-180.png für den iPad-Startbildschirm)
 schriften/      Schriften Fredoka und Nunito (SIL Open Font License)
 mockup/         Das klickbare Mockup aus der Planungsphase (nur zur Dokumentation)
+entwuerfe/      Icon-Entwürfe und Vorschau der Ladebildschirm-Varianten (Issue #12)
+tests/          Automatische Prüfung: node tests/pruefung.js (Playwright mit Chromium nötig)
+CLAUDE.md       Arbeitsregeln für Claude
+UEBERGABE.md    Projektstand, Entscheidungen und offene Punkte (Übergabe-Dokument)
 ```
 
 **Bilder austauschen:** Datei in `bilder/` durch eine andere mit gleichem Namen ersetzen (SVG, oder PNG/JPG und
